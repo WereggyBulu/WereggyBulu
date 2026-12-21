@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+An undergraduate student at Shandong University of Science and Technology, majoring in Mechatronic Engineering.
 <!--
 **WereggyBulu/WereggyBulu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
